@@ -1,10 +1,15 @@
 # LangChain Core
 langchain
 langchain-core
+langchain_community
 
 # OpenAI Integration
 langchain-openai
 openai
+
+#ollamaintegration
+langchain-ollama
+
 
 # Anthropic Integration
 langchain-anthropic
@@ -18,9 +23,22 @@ langchain-huggingface
 transformers
 huggingface-hub
 
+# Openrouter
+
+langchain_openrouter
+
 # Environment Variable Management
 python-dotenv
+
+#frontend 
+streamlit
 
 # Machine Learning Utilities
 numpy
 scikit-learn
+
+pypdf
+pymupdf
+
+ipykernel
+
